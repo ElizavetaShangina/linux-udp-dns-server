@@ -1,0 +1,4 @@
+udp_dns_server
+udp_dns_client
+*.o
+*.log
